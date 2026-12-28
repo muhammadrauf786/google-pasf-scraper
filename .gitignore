@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+vendor/
+*.log
+*.zip
+pasf_data.db
+pasf_data.json
+pasf_data-*.json
+keywords_queue.json
+nextmovers_posts.json
+pasf_system_logs_*.txt
